@@ -569,7 +569,7 @@ export default function App() {
         <div className="top-actions">
           <span
             className={`save-status ${store.saveError ? 'bad' : ''}`}
-            title={store.lastSaved ? `Last saved ${store.lastSaved.toLocaleTimeString()}` : ''}
+            title={store.lastSaved ? `Last saved ${store.lastSaved.toLocaleTimeString('en-US')}` : ''}
             role="status"
           >
             {store.saveError ? '⚠ Not saved' : '✓ Saved'}

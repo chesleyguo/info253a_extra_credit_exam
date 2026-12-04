@@ -130,7 +130,7 @@ function doneLabel(ts, ref) {
 function shortDate(iso, ref) {
   const n = diffDays(ref, iso)
   if (n <= 1) return ''
-  return new Date(iso + 'T00:00').toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' })
+  return new Date(iso + 'T00:00').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' })
 }
 
 export { localDay }

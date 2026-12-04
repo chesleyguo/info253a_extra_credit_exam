@@ -74,7 +74,7 @@ export default function DataDialog({ tasks, lastSaved, saveError, onReplace, onC
         <p className={saveError ? 'error' : 'muted'} role={saveError ? 'alert' : undefined}>
           {saveError
             ? saveError
-            : `${tasks.length} task${tasks.length === 1 ? '' : 's'} saved in this browser${lastSaved ? ` · last saved ${lastSaved.toLocaleTimeString()}` : ''}.`}
+            : `${tasks.length} task${tasks.length === 1 ? '' : 's'} saved in this browser${lastSaved ? ` · last saved ${lastSaved.toLocaleTimeString('en-US')}` : ''}.`}
         </p>
         <div className="row wrap">
           <button type="button" className="btn primary" onClick={exportJSON}>

@@ -65,9 +65,9 @@ export function formatDue(iso, ref = today()) {
   if (n === -1) return 'Yesterday'
   if (n < -1) return `${-n} days overdue`
   const d = parseISODate(iso)
-  if (n < 7) return d.toLocaleDateString(undefined, { weekday: 'long' })
+  if (n < 7) return d.toLocaleDateString('en-US', { weekday: 'long' })
   const sameYear = d.getFullYear() === parseISODate(ref).getFullYear()
-  return d.toLocaleDateString(undefined, {
+  return d.toLocaleDateString('en-US', {
     month: 'short',
     day: 'numeric',
     ...(sameYear ? {} : { year: 'numeric' }),
@@ -77,7 +77,7 @@ export function formatDue(iso, ref = today()) {
 export function formatLongDate(iso) {
   const d = parseISODate(iso)
   if (!d) return ''
-  return d.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' })
+  return d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' })
 }
 
 // Lower-case phrase for sentences: "today", "tomorrow", "Monday", "Dec 24".
